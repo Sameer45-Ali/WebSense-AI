@@ -185,7 +185,7 @@ This project was engineered as a **Final Year Project (FYP)** by:
 
 <div align="center">
 
-| [<img src="https://github.com/Sameer45-Ali.png" width="100px;"/><br /><sub><b>Sameer Ali</b></sub>](https://github.com/Sameer45-Ali) | [<img src="https://github.com/yasir2340na.png" width="100px;"/><br /><sub><b>Yasir</b></sub>](https://github.com/yasir2340na) | [<img src="https://github.com/ShahzebX.png" width="100px;"/><br /><sub><b>Shahzeb</b></sub>](https://github.com/ShahzebX) |
+| [<img src="https://github.com/Sameer45-Ali.png" width="100px;"/><br /><sub><b>Sameer Ali</b></sub>](https://github.com/Sameer45-Ali) | [<img src="https://github.com/yasir2340na.png" width="100px;"/><br /><sub><b>Yasir</b></sub>](https://github.com/yasir2340na) | [<img src="https://github.com/rehamdil.png" width="100px;"/><br /><sub><b>Rehamdil</b></sub>](https://github.com/rehamdil) |
 | :---: | :---: | :---: |
 | Full-Stack & AI Integration | NLP & Extension Core | Deep Learning & Agents |
 
